@@ -88,4 +88,7 @@ public class IU {
                 + " ganadas de " + jugador.getPartidasJugadas() + " partidas.");
         System.out.println("¡Hasta pronto!");
     }
+
+    
+
 }
